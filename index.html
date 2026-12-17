@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f7fb" />
+  <meta name="description" content="Hub de links do time DHO Solutions." />
+  <title>Hub DHO Solutions</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="splash-screen" id="splash" aria-label="Carregando Hub DHO Solutions"><div class="splash-glow"></div><div class="splash-content"><img src="assets/DHOSolutions.png" alt="DHO Solutions" /><span></span><small>HUB DE PLATAFORMAS</small></div></div>
+  <div class="page-shell">
+    <header class="header">
+      <a class="brand" href="index.html" aria-label="DHO Solutions"><img src="assets/DHOSolutions.png" alt="DHO Solutions" /></a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar modo claro e escuro"><i id="theme-icon" class="fa-solid fa-moon"></i><span id="theme-label">Modo escuro</span></button>
+    </header>
+    <main>
+      <div class="title-row"><div><h1>Hub de links</h1><p>Acesse as plataformas do time DHO.</p></div><label class="search"><i class="fa-solid fa-magnifying-glass"></i><input id="search" type="search" placeholder="Buscar..." /></label></div>
+      <nav id="filters" class="filters" aria-label="Categorias"></nav>
+      <div id="platform-grid" class="platform-grid"></div>
+      <div id="empty" class="empty" hidden><i class="fa-solid fa-magnifying-glass"></i><p>Nenhuma plataforma encontrada.</p><button id="clear">Limpar filtros</button></div>
+    </main>
+    <footer class="footer">DHO Solutions <span>•</span> Uso interno</footer>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
